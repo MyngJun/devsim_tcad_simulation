@@ -1,0 +1,13 @@
+name: devsim-tcad
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - mkl
+  - pandas
+  - matplotlib
+  - pip
+  - pip:
+      - devsim
+      - jupyter
